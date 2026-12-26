@@ -25,7 +25,7 @@ News
 -----
 - **Dec 2026** [Training Reasoning Models on Saturated Problems via Failure-Prefix Conditioning](https://arxiv.org/abs/2601.20829) was accepted to ICLR 2027.
 - **Dec 2026** [On the Limits of Layer Pruning for Generative Reasoning in LLMs](https://arxiv.org/abs/2602.01997) was accepted to EACL 2027 Findings.
-- **Nov 2026** As a side project, Muyan Jiang and I used GPT-5.6 Sol to find a [proof of the constant-width numerical range conjecture](https://arxiv.org/pdf/2611.13461) and verified it in Lean.
+- **Nov 2026** Muyan Jiang and I shared our [proof of the constant-width numerical range conjecture](https://arxiv.org/pdf/2611.13461). We used GPT-5.6 Sol to find the proof and verified it in Lean.
 - **Jul 2026** Joining **SNU**. I will continue working on LLM reasoning & world-event forecasting.
 - **Jan 2026** New preprint: [Training Reasoning Models on Saturated Problems via Failure-Prefix Conditioning](https://arxiv.org/abs/2601.20829).
 {: .news-list}
@@ -74,7 +74,7 @@ Publications & Preprints
 
 - **[A proof of the constant-width numerical range conjecture](https://arxiv.org/pdf/2611.13461)**  
   Muyan Jiang and **Minwu Kim**  
-  Preprint, 2026 · Side project
+  Preprint, 2026
 
 - **[Reinforcement Learning vs. Distillation: Understanding Accuracy and Capability in LLM Reasoning](https://arxiv.org/abs/2505.14216)**  
   **Minwu Kim**\*, Anubhav Shrestha\*, Safal Shrestha, Aadim Nepal, and Keith Ross  
